@@ -1,4 +1,3 @@
-=======================
 This is the main header
 =======================
 
@@ -25,7 +24,7 @@ means it is some sort of *command* that RST interprets.
 As for lists, agian, it is very close to the markdown approach:
 
 Bullet lists
-""""""""""""
+^^^^^^^^^^^^
 
 - This is my first item
 - This is the second item
@@ -34,7 +33,7 @@ Bullet lists
 - The last item
 
 Manullay numbered list
-""""""""""""""""""""""
+^^^^^^^^^^^^^^^^^^^^^^
 
 1. Now this is my first item
 2. My second item
@@ -45,14 +44,14 @@ Manullay numbered list
 3. Final item
 
 Automatic numbered list
-"""""""""""""""""""""""
+^^^^^^^^^^^^^^^^^^^^^^^
 
-# Try first item again
-# Second item
+#. Try first item again
+#. Second item
 
-  # Subitem list
-  # Second subitem
+  #. Subitem list
+  #. Second subitem
 
-# The last item
+#. The last item
 
 
