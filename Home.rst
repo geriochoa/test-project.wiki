@@ -23,4 +23,4 @@ And why not, some javascript
 
 Now let's try file inclusion
 
-.. include:: RST-example.rst
+.. include:: ./RST-example.rst
