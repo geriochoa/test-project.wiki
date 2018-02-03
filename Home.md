@@ -1,3 +1,0 @@
-# Hello World
-
-This is the main page of the wiki
