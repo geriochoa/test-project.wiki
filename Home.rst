@@ -21,5 +21,6 @@ And why not, some javascript
   var test = "hola"
   console.log(test)
 
-Now let's try it.
+Now let's try file inclusion
 
+.. include:: RST-example.rst
